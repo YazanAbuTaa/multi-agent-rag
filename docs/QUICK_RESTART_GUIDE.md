@@ -1,4 +1,4 @@
-# 🔄 Quick Restart Guide
+#  Quick Restart Guide
 
 ## Common Restart Scenarios
 
@@ -66,7 +66,7 @@ docker-compose logs -f
 
 ---
 
-## 🚀 Quick Access URLs
+##  Quick Access URLs
 
 After restart, your services are available at:
 
@@ -82,7 +82,7 @@ After restart, your services are available at:
 
 ---
 
-## 🔍 Health Check Commands
+##  Health Check Commands
 
 ```powershell
 # Check all services
@@ -100,7 +100,7 @@ curl http://localhost:8000/api/v1/health
 
 ---
 
-## 📊 Service Status
+##  Service Status
 
 ```powershell
 # See resource usage
@@ -115,7 +115,7 @@ docker ps -a
 
 ---
 
-## 🛠️ Troubleshooting
+## ️ Troubleshooting
 
 ### Container Won't Start
 ```powershell
@@ -153,7 +153,7 @@ docker exec -it genie-redis redis-cli ping
 
 ---
 
-## 💡 Pro Tips
+##  Pro Tips
 
 1. **Always check logs first**
    ```powershell
@@ -176,7 +176,7 @@ docker exec -it genie-redis redis-cli ping
 
 ---
 
-## 🎯 Most Common Commands
+##  Most Common Commands
 
 ```powershell
 # Daily development workflow
@@ -193,4 +193,4 @@ docker-compose build --no-cache genie-api    # Clean rebuild
 
 ---
 
-**Bookmark this guide for quick reference!** 🔖
+**Bookmark this guide for quick reference!** 

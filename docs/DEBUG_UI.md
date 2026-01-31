@@ -1,21 +1,21 @@
-## 🔧 Debug UI for Backend Systems
+##  Debug UI for Backend Systems
 
 ## What I Built for You
 
 A **comprehensive visual debugger** specifically designed for your multi-agent RAG system with:
 
 ### Features:
-1. **🏥 Real-time Service Health** - PostgreSQL, Redis, Gemini API status
-2. **📊 System Metrics** - CPU, memory, disk usage
-3. **🤖 Agent Testing** - Test individual agents in isolation
-4. **🔀 Routing Simulator** - See which agent would handle a query
-5. **🔍 Vector Search Tester** - Test RAG similarity search
-6. **⚙️ Configuration Viewer** - See all settings (sanitized)
-7. **📈 Live Updates** - Auto-refreshes every 30 seconds
+1. ** Real-time Service Health** - PostgreSQL, Redis, Gemini API status
+2. ** System Metrics** - CPU, memory, disk usage
+3. ** Agent Testing** - Test individual agents in isolation
+4. ** Routing Simulator** - See which agent would handle a query
+5. ** Vector Search Tester** - Test RAG similarity search
+6. **️ Configuration Viewer** - See all settings (sanitized)
+7. ** Live Updates** - Auto-refreshes every 30 seconds
 
 ---
 
-## 🚀 Access the Debug UI
+##  Access the Debug UI
 
 ### Open in Browser:
 ```
@@ -30,18 +30,18 @@ http://localhost:8000/
 
 ---
 
-## 🎯 What Problem This Solves
+##  What Problem This Solves
 
 ### Traditional Backend Debugging Pain Points:
 
-❌ **Before:**
+ **Before:**
 - Digging through logs to understand what happened
 - No visual representation of agent flow
 - Hard to test individual components
 - Difficult to see system state at a glance
 - No way to simulate routing without full execution
 
-✅ **Now with Debug UI:**
+ **Now with Debug UI:**
 - Visual representation of entire system
 - Test agents independently
 - Simulate routing decisions
@@ -50,7 +50,7 @@ http://localhost:8000/
 
 ---
 
-## 📚 Industry Tools & Landscape
+##  Industry Tools & Landscape
 
 ### What People Use:
 
@@ -102,7 +102,7 @@ http://localhost:8000/
 
 ---
 
-## 🤔 Why Not Always Done?
+##  Why Not Always Done?
 
 ### Reasons Backend Systems Often Skip Debug UIs:
 
@@ -145,7 +145,7 @@ if settings.debug:
 
 ---
 
-## 🌟 Why It's CRITICAL for AI/Agent Systems
+##  Why It's CRITICAL for AI/Agent Systems
 
 ### AI Systems Are Special:
 
@@ -176,7 +176,7 @@ if settings.debug:
 
 ---
 
-## 🎨 Your Debug UI Features Explained
+##  Your Debug UI Features Explained
 
 ### 1. **System Info**
 ```
@@ -190,9 +190,9 @@ Memory Usage: 68.2%
 
 ### 2. **Service Health**
 ```
-PostgreSQL/PGVector: ✅ healthy (8 documents)
-Redis: ✅ healthy (256MB used)
-Gemini API: ✅ configured
+PostgreSQL/PGVector:  healthy (8 documents)
+Redis:  healthy (256MB used)
+Gemini API:  configured
 ```
 
 **Why useful**: See if dependencies are working
@@ -240,7 +240,7 @@ Document: "Device X supports WiFi 802.11ac..."
 
 ---
 
-## 🏢 Real-World Examples
+##  Real-World Examples
 
 ### Example 1: Debugging Misrouting
 
@@ -285,7 +285,7 @@ Document: "Device X supports WiFi 802.11ac..."
 
 ---
 
-## 🚀 Advanced Features You Could Add
+##  Advanced Features You Could Add
 
 ### 1. **Request Replay**
 - Save failed requests
@@ -321,7 +321,7 @@ User → Supervisor → Device Agent → Vector Store → LLM → Widget Formatt
 
 ---
 
-## 📊 Comparison: With vs Without Debug UI
+##  Comparison: With vs Without Debug UI
 
 ### Without Debug UI:
 ```
@@ -353,7 +353,7 @@ Time: Minutes
 
 ---
 
-## 🎓 Best Practices
+##  Best Practices
 
 ### 1. **Only Enable in Development**
 ```python
@@ -387,7 +387,7 @@ async def endpoint(token: str = Depends(verify_admin_token)):
 
 ---
 
-## 🔮 Future of Backend Debugging
+##  Future of Backend Debugging
 
 ### Trends:
 
@@ -413,33 +413,33 @@ async def endpoint(token: str = Depends(verify_admin_token)):
 
 ---
 
-## 🎯 Your Debug UI Advantages
+##  Your Debug UI Advantages
 
 ### What Makes It Special:
 
-✅ **Tailored to Multi-Agent Systems**
+ **Tailored to Multi-Agent Systems**
 - Agent-specific testing
 - Routing simulation
 - Vector search testing
 
-✅ **Zero Additional Infrastructure**
+ **Zero Additional Infrastructure**
 - Built into your app
 - No external dependencies
 - Works anywhere
 
-✅ **Real-time & Interactive**
+ **Real-time & Interactive**
 - Instant feedback
 - No deploy cycle
 - Live system state
 
-✅ **Developer Friendly**
+ **Developer Friendly**
 - Clean UI
 - Clear information
 - Easy to use
 
 ---
 
-## 📚 Resources
+##  Resources
 
 ### Learn More:
 
@@ -457,24 +457,24 @@ async def endpoint(token: str = Depends(verify_admin_token)):
 
 ---
 
-## 🎉 Conclusion
+##  Conclusion
 
 ### You Now Have:
 
-✅ **Visual representation** of your entire system
-✅ **Interactive testing** for all components  
-✅ **Real-time monitoring** of services
-✅ **Instant debugging** without log diving
-✅ **Portfolio-worthy** feature
+ **Visual representation** of your entire system
+ **Interactive testing** for all components  
+ **Real-time monitoring** of services
+ **Instant debugging** without log diving
+ **Portfolio-worthy** feature
 
 ### This Demonstrates:
 
-- 🏆 **Understanding of complex systems**
-- 🧠 **Developer experience focus**
-- 🎨 **Full-stack capabilities**
-- 🔍 **Production-ready thinking**
+-  **Understanding of complex systems**
+-  **Developer experience focus**
+-  **Full-stack capabilities**
+-  **Production-ready thinking**
 
-**Debug UIs are becoming standard for AI systems - you're ahead of the curve!** 🚀
+**Debug UIs are becoming standard for AI systems - you're ahead of the curve!** 
 
 ---
 
@@ -491,4 +491,4 @@ docker-compose up -d
 start http://localhost:8000/debug
 ```
 
-**Happy Debugging!** 🔧
+**Happy Debugging!** 

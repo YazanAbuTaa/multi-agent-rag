@@ -1,10 +1,10 @@
-# 📊 Complete Monitoring Guide
+#  Complete Monitoring Guide
 
 Everything you need to observe your Genie Multi-Agent System.
 
 ---
 
-## 🎯 Quick Access Dashboard
+##  Quick Access Dashboard
 
 ### Service URLs
 | Service | URL | Credentials |
@@ -21,7 +21,7 @@ Everything you need to observe your Genie Multi-Agent System.
 
 ---
 
-## 🐳 Docker Container Monitoring
+##  Docker Container Monitoring
 
 ### Check All Containers
 
@@ -55,7 +55,7 @@ docker stats genie-multi-agent-api genie-postgres genie-redis
 
 ---
 
-## 📋 View Logs
+##  View Logs
 
 ### All Services
 
@@ -104,7 +104,7 @@ docker-compose logs genie-api | findstr "ERROR"
 
 ---
 
-## 🌐 Web Interfaces
+##  Web Interfaces
 
 ### 1. API Documentation (Swagger UI)
 
@@ -142,7 +142,7 @@ docker-compose logs genie-api | findstr "ERROR"
 **What to Do**:
 
 1. **Add Prometheus Data Source**:
-   - Go to: Settings (⚙️) → Data Sources
+   - Go to: Settings (️) → Data Sources
    - Click "Add data source"
    - Select "Prometheus"
    - URL: `http://prometheus:9090`
@@ -206,7 +206,7 @@ up{job="genie-api"}
 
 ---
 
-## 🔍 Service Health Checks
+##  Service Health Checks
 
 ### Quick Health Check Script
 
@@ -214,48 +214,48 @@ Create `scripts/check_health.ps1`:
 
 ```powershell
 # Check API
-Write-Host "🔍 Checking API..." -ForegroundColor Cyan
+Write-Host " Checking API..." -ForegroundColor Cyan
 $api = Invoke-RestMethod -Uri "http://localhost:8000/api/v1/health" -Method Get
-Write-Host "✅ API Status: $($api.status)" -ForegroundColor Green
+Write-Host " API Status: $($api.status)" -ForegroundColor Green
 Write-Host "   Version: $($api.version)" -ForegroundColor Gray
 
 # Check PostgreSQL
-Write-Host "`n🔍 Checking PostgreSQL..." -ForegroundColor Cyan
+Write-Host "`n Checking PostgreSQL..." -ForegroundColor Cyan
 $pgResult = docker exec genie-postgres pg_isready -U genie_user -d genie_db
 if ($LASTEXITCODE -eq 0) {
-    Write-Host "✅ PostgreSQL: Ready" -ForegroundColor Green
+    Write-Host " PostgreSQL: Ready" -ForegroundColor Green
 } else {
-    Write-Host "❌ PostgreSQL: Not Ready" -ForegroundColor Red
+    Write-Host " PostgreSQL: Not Ready" -ForegroundColor Red
 }
 
 # Check Redis
-Write-Host "`n🔍 Checking Redis..." -ForegroundColor Cyan
+Write-Host "`n Checking Redis..." -ForegroundColor Cyan
 $redisResult = docker exec genie-redis redis-cli ping
 if ($redisResult -eq "PONG") {
-    Write-Host "✅ Redis: $redisResult" -ForegroundColor Green
+    Write-Host " Redis: $redisResult" -ForegroundColor Green
 } else {
-    Write-Host "❌ Redis: Not responding" -ForegroundColor Red
+    Write-Host " Redis: Not responding" -ForegroundColor Red
 }
 
 # Check Prometheus
-Write-Host "`n🔍 Checking Prometheus..." -ForegroundColor Cyan
+Write-Host "`n Checking Prometheus..." -ForegroundColor Cyan
 try {
     $prom = Invoke-RestMethod -Uri "http://localhost:9091/-/healthy" -Method Get
-    Write-Host "✅ Prometheus: Healthy" -ForegroundColor Green
+    Write-Host " Prometheus: Healthy" -ForegroundColor Green
 } catch {
-    Write-Host "❌ Prometheus: Not responding" -ForegroundColor Red
+    Write-Host " Prometheus: Not responding" -ForegroundColor Red
 }
 
 # Check Grafana
-Write-Host "`n🔍 Checking Grafana..." -ForegroundColor Cyan
+Write-Host "`n Checking Grafana..." -ForegroundColor Cyan
 try {
     $grafana = Invoke-RestMethod -Uri "http://localhost:3001/api/health" -Method Get
-    Write-Host "✅ Grafana: Healthy" -ForegroundColor Green
+    Write-Host " Grafana: Healthy" -ForegroundColor Green
 } catch {
-    Write-Host "❌ Grafana: Not responding" -ForegroundColor Red
+    Write-Host " Grafana: Not responding" -ForegroundColor Red
 }
 
-Write-Host "`n🎉 Health check complete!" -ForegroundColor Cyan
+Write-Host "`n Health check complete!" -ForegroundColor Cyan
 ```
 
 Run it:
@@ -281,7 +281,7 @@ curl http://localhost:8000/metrics
 
 ---
 
-## 📊 Database Monitoring
+##  Database Monitoring
 
 ### PostgreSQL
 
@@ -369,7 +369,7 @@ EXIT
 
 ---
 
-## 📈 Application Metrics
+##  Application Metrics
 
 ### View All Metrics
 
@@ -411,7 +411,7 @@ openai_cost_usd_total           # Cost tracking
 
 ---
 
-## 🎨 Custom Monitoring Dashboard
+##  Custom Monitoring Dashboard
 
 ### Create a Simple HTML Dashboard
 
@@ -435,35 +435,35 @@ openai_cost_usd_total           # Cost tracking
     </style>
 </head>
 <body>
-    <h1>🎯 Genie Multi-Agent System</h1>
+    <h1> Genie Multi-Agent System</h1>
     
     <div class="service healthy">
-        <h3>🌐 API (Port 8000)</h3>
-        <a href="http://localhost:8000/docs" target="_blank">📚 API Documentation</a> |
-        <a href="http://localhost:8000/api/v1/health" target="_blank">💚 Health Check</a> |
-        <a href="http://localhost:8000/metrics" target="_blank">📊 Metrics</a>
+        <h3> API (Port 8000)</h3>
+        <a href="http://localhost:8000/docs" target="_blank"> API Documentation</a> |
+        <a href="http://localhost:8000/api/v1/health" target="_blank"> Health Check</a> |
+        <a href="http://localhost:8000/metrics" target="_blank"> Metrics</a>
     </div>
     
     <div class="service healthy">
-        <h3>📊 Grafana (Port 3001)</h3>
-        <a href="http://localhost:3001" target="_blank">🎨 Open Dashboards</a>
+        <h3> Grafana (Port 3001)</h3>
+        <a href="http://localhost:3001" target="_blank"> Open Dashboards</a>
         <p>Username: admin | Password: admin</p>
     </div>
     
     <div class="service healthy">
-        <h3>📈 Prometheus (Port 9091)</h3>
-        <a href="http://localhost:9091" target="_blank">🔍 Query Metrics</a> |
-        <a href="http://localhost:9091/targets" target="_blank">🎯 Targets</a>
+        <h3> Prometheus (Port 9091)</h3>
+        <a href="http://localhost:9091" target="_blank"> Query Metrics</a> |
+        <a href="http://localhost:9091/targets" target="_blank"> Targets</a>
     </div>
     
     <div class="service healthy">
-        <h3>🗄️ PostgreSQL (Port 5432)</h3>
+        <h3>️ PostgreSQL (Port 5432)</h3>
         <p>Host: localhost | Database: genie_db | User: genie_user</p>
         <code>docker exec -it genie-postgres psql -U genie_user -d genie_db</code>
     </div>
     
     <div class="service healthy">
-        <h3>🔴 Redis (Port 6379)</h3>
+        <h3> Redis (Port 6379)</h3>
         <p>Host: localhost</p>
         <code>docker exec -it genie-redis redis-cli</code>
     </div>
@@ -478,7 +478,7 @@ start monitoring/dashboard.html
 
 ---
 
-## 🚨 Alert on Issues
+##  Alert on Issues
 
 ### Watch for Errors in Logs
 
@@ -499,7 +499,7 @@ docker stats --format "table {{.Name}}\t{{.CPUPerc}}\t{{.MemUsage}}"
 
 ---
 
-## 🔧 Troubleshooting Tools
+##  Troubleshooting Tools
 
 ### If Something's Wrong
 
@@ -539,7 +539,7 @@ curl http://localhost:9091/-/healthy
 
 ---
 
-## 📱 Mobile/Remote Monitoring
+##  Mobile/Remote Monitoring
 
 ### Port Forwarding (for remote access)
 
@@ -557,7 +557,7 @@ ipconfig | findstr IPv4
 
 ---
 
-## 🎯 Quick Reference Commands
+##  Quick Reference Commands
 
 ```powershell
 # See all services
@@ -593,7 +593,7 @@ docker stats
 
 ---
 
-## 📚 Next Steps
+##  Next Steps
 
 1. **Set up Grafana Dashboards**: Create visualizations
 2. **Configure Alerts**: Get notified of issues
@@ -602,4 +602,4 @@ docker stats
 
 ---
 
-**🎉 You now have complete observability of your system!**
+** You now have complete observability of your system!**

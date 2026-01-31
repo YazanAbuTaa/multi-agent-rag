@@ -4,11 +4,11 @@ This project uses **Google Gemini 2.0 Flash** as the LLM provider instead of Ope
 
 ## Why Gemini?
 
-- ✅ **Cost-effective**: Gemini 2.0 Flash is highly cost-efficient
-- ✅ **Fast**: Optimized for low-latency responses
-- ✅ **Capable**: Strong performance on multi-agent routing and text generation
-- ✅ **Google Cloud integration**: Easy integration with Google Cloud services
-- ✅ **Multimodal ready**: Support for text, images, and more
+-  **Cost-effective**: Gemini 2.0 Flash is highly cost-efficient
+-  **Fast**: Optimized for low-latency responses
+-  **Capable**: Strong performance on multi-agent routing and text generation
+-  **Google Cloud integration**: Easy integration with Google Cloud services
+-  **Multimodal ready**: Support for text, images, and more
 
 ## Getting Your API Key
 
@@ -64,11 +64,11 @@ If you want to switch back to OpenAI:
 
 | Feature | Gemini 2.0 Flash | GPT-4 Turbo |
 |---------|------------------|-------------|
-| **Speed** | ⚡ Very Fast (~1-2s) | Fast (~2-3s) |
-| **Cost** | 💰 Very Low | Higher |
+| **Speed** |  Very Fast (~1-2s) | Fast (~2-3s) |
+| **Cost** |  Very Low | Higher |
 | **Context** | 1M tokens | 128K tokens |
 | **Quality** | Excellent | Excellent |
-| **Multimodal** | ✅ Yes | ✅ Yes |
+| **Multimodal** |  Yes |  Yes |
 
 ## Pricing (as of 2026)
 

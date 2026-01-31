@@ -114,12 +114,12 @@ Establish clear governance structure for the development, deployment, and operat
    - Robust error handling
 
 ### Prohibited Use Cases
-- ❌ Medical diagnosis or health advice
-- ❌ Legal advice or representation
-- ❌ Financial investment decisions
-- ❌ Automated hiring decisions
-- ❌ Content that promotes harm
-- ❌ Impersonation of real individuals
+-  Medical diagnosis or health advice
+-  Legal advice or representation
+-  Financial investment decisions
+-  Automated hiring decisions
+-  Content that promotes harm
+-  Impersonation of real individuals
 
 ### Required Human Oversight
 - High-stakes decisions (e.g., account suspensions)
@@ -168,12 +168,12 @@ Establish clear governance structure for the development, deployment, and operat
    - Secure deletion methods
 
 ### User Rights (GDPR Compliance)
-- ✅ Right to access data
-- ✅ Right to rectification
-- ✅ Right to erasure
-- ✅ Right to data portability
-- ✅ Right to object
-- ✅ Right to human review
+-  Right to access data
+-  Right to rectification
+-  Right to erasure
+-  Right to data portability
+-  Right to object
+-  Right to human review
 
 ---
 

@@ -2,7 +2,7 @@
 
 Complete guide to setting up Redis and PGVector locally for the Genie Multi-Agent System.
 
-## 🎯 Overview
+##  Overview
 
 This project uses:
 - **PostgreSQL with PGVector** - Vector database for RAG (semantic search)
@@ -11,7 +11,7 @@ This project uses:
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Start All Services
 
@@ -52,7 +52,7 @@ python scripts/populate_vector_store.py
 
 ---
 
-## 📦 PostgreSQL with PGVector
+##  PostgreSQL with PGVector
 
 ### What is PGVector?
 
@@ -140,7 +140,7 @@ cat backup.sql | docker exec -i genie-postgres psql -U genie_user -d genie_db
 
 ---
 
-## 🔴 Redis
+##  Redis
 
 ### What is Redis?
 
@@ -226,7 +226,7 @@ LRANGE mylist 0 -1
 
 ---
 
-## 🔧 Troubleshooting
+##  Troubleshooting
 
 ### PostgreSQL Issues
 
@@ -300,7 +300,7 @@ docker inspect genie-redis | findstr NetworkMode
 
 ---
 
-## 📊 Monitoring
+##  Monitoring
 
 ### PostgreSQL Monitoring
 
@@ -343,7 +343,7 @@ redis-cli INFO memory
 
 ---
 
-## 🔄 Data Management
+##  Data Management
 
 ### Adding Documents to Vector Store
 
@@ -383,7 +383,7 @@ docker-compose down -v
 
 ---
 
-## 🎯 Production Considerations
+##  Production Considerations
 
 ### PostgreSQL
 
@@ -407,7 +407,7 @@ docker-compose down -v
 
 ---
 
-## 📚 Additional Resources
+##  Additional Resources
 
 - [PGVector Documentation](https://github.com/pgvector/pgvector)
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/)
@@ -416,7 +416,7 @@ docker-compose down -v
 
 ---
 
-## ✅ Verification Checklist
+##  Verification Checklist
 
 After setup, verify:
 
@@ -432,4 +432,4 @@ After setup, verify:
 
 ---
 
-**🎉 You're all set! Your infrastructure is ready for the Genie Multi-Agent System.**
+** You're all set! Your infrastructure is ready for the Genie Multi-Agent System.**

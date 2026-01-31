@@ -1,4 +1,4 @@
-# 🧞 Genie Multi-Agent RAG System
+#  Genie Multi-Agent RAG System
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![Docker](https://img.shields.io/badge/docker-ready-brightgreen.svg)](https://www.docker.com/)
@@ -11,20 +11,20 @@ Built for AI Solution Architect portfolio - demonstrates enterprise-grade AI sys
 
 ---
 
-## 🎯 Project Overview
+##  Project Overview
 
 This is a **hierarchical multi-agent system** that intelligently routes user queries to specialized agents, retrieves relevant context from a vector store (RAG), and returns responses as rich UI widgets. It's designed for production deployment with:
 
-- ✅ **Zero hallucinations** through grounded RAG retrieval
-- ✅ **GDPR compliance** for European market deployment
-- ✅ **Multi-tenant isolation** for SaaS scalability
-- ✅ **Comprehensive security** (auth, rate limiting, prompt injection detection)
-- ✅ **Full observability** (Prometheus, Grafana, LangSmith)
-- ✅ **Production metrics** tracking accuracy, governance, and performance
+-  **Zero hallucinations** through grounded RAG retrieval
+-  **GDPR compliance** for European market deployment
+-  **Multi-tenant isolation** for SaaS scalability
+-  **Comprehensive security** (auth, rate limiting, prompt injection detection)
+-  **Full observability** (Prometheus, Grafana, LangSmith)
+-  **Production metrics** tracking accuracy, governance, and performance
 
 ---
 
-## 🏗️ Architecture
+## ️ Architecture
 
 ### Supervisor Pattern
 ```
@@ -60,7 +60,7 @@ User Query → Supervisor Agent (LangGraph)
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Docker Desktop
@@ -92,11 +92,11 @@ docker-compose logs -f genie-api
 
 | Service | URL | Credentials |
 |---------|-----|-------------|
-| **🔧 Debug UI** | http://localhost:8000/debug | - |
-| **📚 API Docs** | http://localhost:8000/docs | - |
-| **📊 Grafana** | http://localhost:3001 | admin/admin |
-| **🔥 Prometheus** | http://localhost:9091 | - |
-| **💚 Health Check** | http://localhost:8000/api/v1/health | - |
+| ** Debug UI** | http://localhost:8000/debug | - |
+| ** API Docs** | http://localhost:8000/docs | - |
+| ** Grafana** | http://localhost:3001 | admin/admin |
+| ** Prometheus** | http://localhost:9091 | - |
+| ** Health Check** | http://localhost:8000/api/v1/health | - |
 
 ### 4. Test the API
 
@@ -115,7 +115,7 @@ curl -X POST http://localhost:8000/api/v1/chat \
 
 ---
 
-## 🎨 Features
+##  Features
 
 ### 1. **Intelligent Agent Routing**
 - Supervisor analyzes query and routes to the best agent
@@ -129,14 +129,14 @@ curl -X POST http://localhost:8000/api/v1/chat \
 
 ### 3. **Rich Widget Responses**
 Generate dynamic UI widgets:
-- 📝 **Text** - Formatted responses
-- 🖼️ **Image** - Images with captions
-- 🔗 **Link** - Call-to-action links
-- 🔘 **Action Buttons** - Interactive buttons
-- 📊 **Table** - Structured data
-- 📈 **Charts** - Line & bar charts
+-  **Text** - Formatted responses
+- ️ **Image** - Images with captions
+-  **Link** - Call-to-action links
+-  **Action Buttons** - Interactive buttons
+-  **Table** - Structured data
+-  **Charts** - Line & bar charts
 
-### 4. **GDPR Compliance** ⚖️
+### 4. **GDPR Compliance** ️
 Ready for European market deployment:
 - PII detection and masking
 - Data export (Right to Data Portability - Article 20)
@@ -145,14 +145,14 @@ Ready for European market deployment:
 - Consent management
 - Encryption at rest and in transit
 
-### 5. **Multi-Tenant Isolation** 🏢
+### 5. **Multi-Tenant Isolation** 
 SaaS-ready architecture:
 - Tenant ID on all queries
 - Row-level security (RLS) in PostgreSQL
 - Zero-tolerance for isolation violations
 - Per-tenant performance tracking
 
-### 6. **Security & Access Control** 🔒
+### 6. **Security & Access Control** 
 - Authentication monitoring
 - Rate limiting per endpoint
 - Prompt injection detection
@@ -167,7 +167,7 @@ SaaS-ready architecture:
 - **Structured Logging** - Loguru with JSON output
 - **Debug UI** - Interactive system debugger
 
-### 8. **AI Success Metrics** 📊
+### 8. **AI Success Metrics** 
 Track what matters for production:
 - Response accuracy rate (hallucination prevention)
 - Agent routing accuracy
@@ -179,18 +179,18 @@ Track what matters for production:
 
 ---
 
-## 🔧 Debug UI
+##  Debug UI
 
 The **crown jewel** of this project - a custom-built debug interface:
 
 ### Features:
-- 📊 **Success Metrics Dashboard** - Production AI health indicators
-- 🏥 **Real-time Service Health** - All services at a glance
-- 🤖 **Agent Testing** - Test individual agents in isolation
-- 🔀 **Routing Simulator** - See routing decisions without execution
-- 🔍 **Vector Search** - Test RAG retrieval interactively
-- ⚙️ **Configuration Viewer** - All settings (sanitized)
-- 🔗 **Quick Links** - One-click access to all services
+-  **Success Metrics Dashboard** - Production AI health indicators
+-  **Real-time Service Health** - All services at a glance
+-  **Agent Testing** - Test individual agents in isolation
+-  **Routing Simulator** - See routing decisions without execution
+-  **Vector Search** - Test RAG retrieval interactively
+- ️ **Configuration Viewer** - All settings (sanitized)
+-  **Quick Links** - One-click access to all services
 
 **Every metric has hover tooltips** explaining:
 - Why it matters
@@ -202,7 +202,7 @@ The **crown jewel** of this project - a custom-built debug interface:
 
 ---
 
-## 📊 Success Metrics Tracked
+##  Success Metrics Tracked
 
 ### Accuracy & Hallucination Prevention
 - Response accuracy rate (target: >95%)
@@ -237,7 +237,7 @@ The **crown jewel** of this project - a custom-built debug interface:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 genie-multi-agent-rag/
@@ -291,7 +291,7 @@ genie-multi-agent-rag/
 
 ---
 
-## 🎓 Learning Resources
+##  Learning Resources
 
 This project demonstrates:
 
@@ -332,7 +332,7 @@ This project demonstrates:
 
 ---
 
-## 🔄 Development Workflow
+##  Development Workflow
 
 ### Make Code Changes
 ```bash
@@ -372,16 +372,16 @@ docker-compose logs -f
 
 ---
 
-## 📈 Roadmap
+##  Roadmap
 
-### Phase 1: Foundation ✅
+### Phase 1: Foundation 
 - [x] Multi-agent system with LangGraph
 - [x] RAG with PGVector
 - [x] REST API with FastAPI
 - [x] Docker orchestration
 - [x] Debug UI
 
-### Phase 2: Production Readiness ✅
+### Phase 2: Production Readiness 
 - [x] Success metrics tracking
 - [x] GDPR compliance framework
 - [x] Multi-tenant isolation
@@ -405,19 +405,19 @@ docker-compose logs -f
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for development guidelines.
 
 ---
 
-## 📄 License
+##  License
 
 MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
-## 🌟 Why This Project?
+##  Why This Project?
 
 ### Portfolio Value
 
@@ -452,16 +452,16 @@ This project demonstrates **senior-level AI engineering** skills:
 
 ---
 
-## 📞 Contact
+##  Contact
 
 **Yazan Abu Taa**  
-📍 Amman, Jordan  
-🔗 [GitHub](https://github.com/YazanAbuTaa)  
-💼 Portfolio Project for AI Solution Architect roles
+ Amman, Jordan  
+ [GitHub](https://github.com/YazanAbuTaa)  
+ Portfolio Project for AI Solution Architect roles
 
 ---
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - **LangChain** & **LangGraph** - Multi-agent framework
 - **Google Gemini** - LLM provider
@@ -471,6 +471,6 @@ This project demonstrates **senior-level AI engineering** skills:
 
 ---
 
-**Built with ❤️ for production AI systems at scale** 🚀
+**Built with ️ for production AI systems at scale** 
 
 ⭐ **Star this repo if you find it helpful!**

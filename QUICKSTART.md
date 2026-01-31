@@ -1,4 +1,4 @@
-# 🚀 Quick Start Guide
+#  Quick Start Guide
 
 ```
    ____            _        __  __       _ _   _                                    _   
@@ -27,7 +27,7 @@ cp .env.example .env
 
 ### Step 2: Choose Your Path
 
-#### 🐳 **Option A: Docker (Recommended)**
+####  **Option A: Docker (Recommended)**
 
 Perfect for: Quick demo, production deployment
 
@@ -43,12 +43,12 @@ docker-compose logs -f genie-api
 ```
 
 **Services Started:**
-- ✅ Genie API → http://localhost:8000
-- ✅ Redis → localhost:6379
-- ✅ Prometheus → http://localhost:9091
-- ✅ Grafana → http://localhost:3001
+-  Genie API → http://localhost:8000
+-  Redis → localhost:6379
+-  Prometheus → http://localhost:9091
+-  Grafana → http://localhost:3001
 
-#### 💻 **Option B: Local Development**
+####  **Option B: Local Development**
 
 Perfect for: Development, debugging, testing
 
@@ -114,7 +114,7 @@ curl -X POST http://localhost:8000/api/v1/chat \
 
 ### Step 4: Explore! (2 minutes)
 
-#### 📚 Interactive API Docs
+####  Interactive API Docs
 Open in browser: **http://localhost:8000/docs**
 
 Try the interactive Swagger UI:
@@ -123,14 +123,14 @@ Try the interactive Swagger UI:
 3. Enter a message
 4. Execute and see the response
 
-#### 📊 Grafana Dashboards
+####  Grafana Dashboards
 Open in browser: **http://localhost:3001**
 - Username: `admin`
 - Password: `admin`
 
 View metrics and dashboards for the system.
 
-#### 📈 Prometheus Metrics
+####  Prometheus Metrics
 Open in browser: **http://localhost:9091**
 
 Query metrics like:
@@ -140,7 +140,7 @@ Query metrics like:
 
 ---
 
-## 🎯 Try These Sample Queries
+##  Try These Sample Queries
 
 ### Device Integration Query
 ```bash
@@ -184,7 +184,7 @@ curl -X POST http://localhost:8000/api/v1/chat \
 
 ---
 
-## 📱 Integration Examples
+##  Integration Examples
 
 ### JavaScript/TypeScript
 ```javascript
@@ -235,7 +235,7 @@ curl -X POST http://localhost:8000/api/v1/chat \
 
 ---
 
-## 🧪 Run Tests
+##  Run Tests
 
 ```bash
 # All tests
@@ -251,7 +251,7 @@ start htmlcov/index.html # Windows
 
 ---
 
-## 🛑 Stop Services
+##  Stop Services
 
 ### Docker
 ```bash
@@ -270,7 +270,7 @@ docker stop genie-redis
 
 ---
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Issue: "Port already in use"
 ```bash
@@ -280,10 +280,10 @@ netstat -ano | findstr :8000   # Windows
 ```
 
 ### Issue: "Gemini API Error"
-- ✅ Check `.env` has valid `GOOGLE_API_KEY`
-- ✅ Get your key from [Google AI Studio](https://makersuite.google.com/app/apikey)
-- ✅ Verify API key is enabled
-- ✅ Check internet connection
+-  Check `.env` has valid `GOOGLE_API_KEY`
+-  Get your key from [Google AI Studio](https://makersuite.google.com/app/apikey)
+-  Verify API key is enabled
+-  Check internet connection
 
 ### Issue: "Redis connection failed"
 ```bash
@@ -317,35 +317,35 @@ tail -f logs/genie_$(date +%Y-%m-%d).log
 
 ---
 
-## 📚 Next Steps
+##  Next Steps
 
 ### Learn More
-- 📖 Read [README.md](README.md) for comprehensive documentation
-- 🏗️ Review [architecture.drawio](architecture.drawio) for system design
-- 📊 Check [docs/SUCCESS_METRICS.md](docs/SUCCESS_METRICS.md) for KPIs
-- 🔒 Read [docs/SECURITY.md](docs/SECURITY.md) for security best practices
+-  Read [README.md](README.md) for comprehensive documentation
+- ️ Review [architecture.drawio](architecture.drawio) for system design
+-  Check [docs/SUCCESS_METRICS.md](docs/SUCCESS_METRICS.md) for KPIs
+-  Read [docs/SECURITY.md](docs/SECURITY.md) for security best practices
 
 ### Customize
-- 🤖 Add new agents in `src/agents/`
-- 🎨 Create new widgets in `src/widgets/`
-- 📝 Modify agent behavior in supervisor
-- 🔧 Configure settings in `.env`
+-  Add new agents in `src/agents/`
+-  Create new widgets in `src/widgets/`
+-  Modify agent behavior in supervisor
+-  Configure settings in `.env`
 
 ### Deploy
-- ☁️ Deploy to AWS/Azure/GCP
-- 🎛️ Set up CI/CD pipeline
-- 📊 Configure monitoring alerts
-- 🔐 Implement authentication
+- ️ Deploy to AWS/Azure/GCP
+- ️ Set up CI/CD pipeline
+-  Configure monitoring alerts
+-  Implement authentication
 
 ### Enhance
-- 📚 Populate RAG vector store
-- 🎯 Fine-tune agent routing
-- 🖼️ Build frontend UI
-- 📱 Create mobile SDK
+-  Populate RAG vector store
+-  Fine-tune agent routing
+- ️ Build frontend UI
+-  Create mobile SDK
 
 ---
 
-## 💡 Pro Tips
+##  Pro Tips
 
 1. **Use .env for configuration** - Never hardcode API keys
 2. **Check logs first** - Most issues show up in logs
@@ -365,20 +365,20 @@ tail -f logs/genie_$(date +%Y-%m-%d).log
 
 ---
 
-## 🎉 You're Ready!
+##  You're Ready!
 
 Your Genie Multi-Agent RAG System is now running!
 
 **Quick Links:**
-- 🔗 API: http://localhost:8000
-- 📚 Docs: http://localhost:8000/docs
-- 📊 Grafana: http://localhost:3001
-- 📈 Prometheus: http://localhost:9091
+-  API: http://localhost:8000
+-  Docs: http://localhost:8000/docs
+-  Grafana: http://localhost:3001
+-  Prometheus: http://localhost:9091
 
-**Happy coding!** 🚀
+**Happy coding!** 
 
 ---
 
 ```
-Made with ❤️ for AI Solution Architects
+Made with ️ for AI Solution Architects
 ```

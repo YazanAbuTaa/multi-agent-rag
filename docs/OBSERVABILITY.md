@@ -260,11 +260,11 @@ DEBUG     # Debug-level messages
 - LLM prompts (sanitized)
 
 #### What NOT to Log
-- ❌ Passwords
-- ❌ API keys
-- ❌ Full user PII (mask it)
-- ❌ Credit card numbers
-- ❌ Session tokens
+-  Passwords
+-  API keys
+-  Full user PII (mask it)
+-  Credit card numbers
+-  Session tokens
 
 ### Log Configuration
 
@@ -707,7 +707,7 @@ def memory_intensive_function():
 
 ```
 ┌────────────────────────────────────────┐
-│  🚨 ACTIVE INCIDENTS                   │
+│   ACTIVE INCIDENTS                   │
 │                                        │
 │  [P0] API Down - 2 minutes             │
 │  [P1] High Latency - 15 minutes        │
