@@ -1,0 +1,117 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Docker
+.dockerignore
+
+# Data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Vector Store
+vectorstore/
+*.faiss
+*.index
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Redis dumps
+dump.rdb
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Secrets (never commit these!)
+*.pem
+*.key
+*.crt
+credentials.json
+secrets.yaml
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Large model files
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pkl
+models/
+
+# Node modules (if any frontend)
+node_modules/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Grafana
+grafana/data/
+
+# Prometheus
+prometheus/data/

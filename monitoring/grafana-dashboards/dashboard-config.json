@@ -1,0 +1,68 @@
+{
+  "dashboard": {
+    "title": "Genie Multi-Agent System - Overview",
+    "tags": ["genie", "multi-agent", "overview"],
+    "timezone": "browser",
+    "panels": [
+      {
+        "title": "API Request Rate",
+        "type": "graph",
+        "targets": [
+          {
+            "expr": "rate(http_requests_total[5m])",
+            "legendFormat": "{{method}} {{endpoint}}"
+          }
+        ]
+      },
+      {
+        "title": "Error Rate",
+        "type": "graph",
+        "targets": [
+          {
+            "expr": "rate(http_requests_total{status_code=~\"5..\"}[5m])",
+            "legendFormat": "5xx errors"
+          }
+        ]
+      },
+      {
+        "title": "Response Time (P95)",
+        "type": "graph",
+        "targets": [
+          {
+            "expr": "histogram_quantile(0.95, rate(http_request_duration_seconds_bucket[5m]))",
+            "legendFormat": "p95 latency"
+          }
+        ]
+      },
+      {
+        "title": "Agent Usage Distribution",
+        "type": "piechart",
+        "targets": [
+          {
+            "expr": "sum by (agent_name) (agent_requests_total)",
+            "legendFormat": "{{agent_name}}"
+          }
+        ]
+      },
+      {
+        "title": "Active Conversations",
+        "type": "stat",
+        "targets": [
+          {
+            "expr": "conversations_active"
+          }
+        ]
+      },
+      {
+        "title": "OpenAI Token Usage",
+        "type": "graph",
+        "targets": [
+          {
+            "expr": "rate(openai_tokens_used_total[5m])",
+            "legendFormat": "{{type}}"
+          }
+        ]
+      }
+    ]
+  }
+}
